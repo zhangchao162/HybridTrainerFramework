@@ -1,0 +1,36 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "hybrid-train-framework"
+version = "0.1.0"
+description = "A distributed training framework for Hybrid models, supporting DDP/DeepSpeed, MoE load balancing, and extensible trainer callbacks"
+readme = "README.md"
+license = {text = "Apache-2.0"}
+requires-python = ">=3.12"
+authors = [
+    {name = "zhangchao"},
+]
+keywords = ["deep-learning", "training-framework", "moe", "distributed-training", "accelerate"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: Apache Software License",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+dependencies = [
+    "torch>=2.7.1",
+    "transformers>=4.57.1",
+    "accelerate>=1.13.0",
+    "numpy",
+    "swanlab",
+    "tqdm",
+]
+
+[project.urls]
+Homepage = "https://github.com/zhangchao162/HybridTrainerFramework.git"
+Source = "https://github.com/zhangchao162/HybridTrainerFramework.git"
+
+[tool.hatch.build.targets.wheel]
+packages = ["."]
