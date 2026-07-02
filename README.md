@@ -1,3 +1,4 @@
+![](https://komarev.com/ghpvc/?username=zhangchao162&repo=HybridTrainerFramework)              
 # GenericTrainer — 通用分布式训练框架
 
 基于 HuggingFace `Accelerate` 构建的通用分布式深度学习训练框架，提供可扩展的回调系统和开箱即用的训练流水线。
